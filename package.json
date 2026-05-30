@@ -12,11 +12,22 @@
     "cli",
     "ci",
     "developer-tools",
-    "zero-dependencies"
+    "zero-dependencies",
+    "compare env files",
+    "dotenv diff",
+    "env comparison",
+    ".env diff",
+    "diff env",
+    "env sync",
+    "env example",
+    "secret redaction",
+    "zero dependencies"
   ],
   "author": "Rushabh Shah",
   "license": "MIT",
-  "engines": { "node": ">=14" },
+  "engines": {
+    "node": ">=14"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/Rushabh5000/env-diff"

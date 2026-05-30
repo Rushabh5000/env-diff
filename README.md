@@ -1,5 +1,8 @@
 # env-diff
 
+![Zero dependencies](https://img.shields.io/badge/dependencies-0-brightgreen) ![Node](https://img.shields.io/badge/node-%3E%3D14-blue) ![License: MIT](https://img.shields.io/badge/license-MIT-green) ![Platform](https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)
+
+
 Compare two `.env` files for missing, extra, and changed keys. Automatically redacts secret-looking values (anything matching `SECRET`, `PASSWORD`, `TOKEN`, `KEY`, `PRIVATE`, etc.). Zero dependencies.
 
 Useful for:
@@ -97,3 +100,19 @@ Exit code is `1` (in `--strict` mode) if any keys are missing or extra.
 ## License
 
 MIT
+
+---
+
+## Keywords
+
+`compare env files` · `dotenv diff` · `env comparison` · `.env diff` · `diff env` · `env sync` · `env example` · `secret redaction` · `zero dependencies` · `cli`
+
+---
+
+<div align="center">
+
+**Built to solve, shared to help — Rushabh Shah 🛠️✨**
+
+<sub>One of 40+ zero-dependency developer CLI tools — no <code>node_modules</code>, ever.</sub>
+
+</div>
