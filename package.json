@@ -1,9 +1,9 @@
 {
-  "name": "env-diff",
+  "name": "@lowdep/env-diff",
   "version": "1.0.0",
   "description": "Compare two .env files for missing, extra, and changed keys — secret-safe redaction, CI-friendly, zero dependencies",
   "bin": {
-    "env-diff": "./bin/env-diff.js"
+    "env-diff": "bin/env-diff.js"
   },
   "keywords": [
     "env",
@@ -28,8 +28,18 @@
   "engines": {
     "node": ">=14"
   },
+  "files": [
+    "bin/"
+  ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/Rushabh5000/env-diff"
+    "url": "git+https://github.com/Rushabh5000/env-diff.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Rushabh5000/env-diff/issues"
+  },
+  "homepage": "https://github.com/Rushabh5000/env-diff#readme",
+  "publishConfig": {
+    "access": "public"
   }
 }
